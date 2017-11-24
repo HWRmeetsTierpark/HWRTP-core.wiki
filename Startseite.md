@@ -1,0 +1,1 @@
+Dieses GitHub-Repository wird für die Entwicklung des Socket-Servers und der Datenbankanbindung genutzt.
