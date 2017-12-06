@@ -12,11 +12,7 @@ Die Daten werden als JSON verschickt und können folgende Inhalte haben.
 | time | Float | Der aktuelle Zeitpunkt zu dem der Besucher das Tor verwendet hat. [(Unixzeit)](https://de.wikipedia.org/wiki/Unixzeit) |
 
 Beispiel:
-`{
-    user : '9783238423',
-    entry : true,
-    time : 1512566524.54
-}`
+`{"user":"9783238423","entry":true,"time":1512566524.54}`
 # Server -> Client:
 
 | JSON Attribut | Datentyp | Beschreibung |
@@ -26,8 +22,4 @@ Beispiel:
 | remaining_time | Integer | Die verbleibenden Minuten, die der Besucher noch im Park verbringen kann.]|
 
 Beispiel:
-`{
-    user : '97832384234',
-    success : true,
-    remaining_time : 52
-}`
+`{"user":"9783238423","success":true,"remaining_time":52}`
