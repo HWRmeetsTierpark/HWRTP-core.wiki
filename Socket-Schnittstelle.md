@@ -21,7 +21,7 @@ Server -> Client:
 | --- | --- | --- |
 | user | String | ID des Besuchers. Die ID wird von der Karte eingelesen. Es handelt sich um eine 10 oder 13-stellige EAN codierte Zahl |
 | success | Boolean | Zeigt an, ob der Besucher zu der angeforderten Aktion (z.B. in den Park eintreten) berechtigt ist. |
-| remaining_time | Integer | Die verbleibenden Minuten, die der Besucher noch im Park verbringen kann.]
+| remaining_time | Integer | Die verbleibenden Minuten, die der Besucher noch im Park verbringen kann.]|
 Beispiel:
 `{
     user : '97832384234',
