@@ -4,6 +4,7 @@ Der Socket-Server wird mit der Anwendung gestartet und wartet auf Verbindungen v
 
 Die Daten werden als JSON verschickt und können folgende Inhalte haben.
 Client -> Server:
+
 | JSON Attribut | Datentyp | Beschreibung |
 | --- | --- | --- |
 
