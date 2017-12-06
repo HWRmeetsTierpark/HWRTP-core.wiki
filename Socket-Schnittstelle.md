@@ -3,7 +3,7 @@ Der Socket-Server wird mit node.js und dem Modul 'ws' realisiert. Die Clients we
 Der Socket-Server wird mit der Anwendung gestartet und wartet auf Verbindungen von Clients. Jedes Zugangstor verbindet sich als eigener Client zum Server. Die Clients können nur direkt mit dem Server kommunizieren, der Server hingegen kann Nachrichten an einzelne Clients oder als Broadcast an alle verbundenen Clients schicken.
 
 Die Daten werden als JSON verschickt und können folgende Inhalte haben.
-Client -> Server:
+# Client -> Server:
 
 | JSON Attribut | Datentyp | Beschreibung |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Beispiel:
     entry : true,
     time : 1512566524.54
 }`
-Server -> Client:
+# Server -> Client:
 
 | JSON Attribut | Datentyp | Beschreibung |
 | --- | --- | --- |
