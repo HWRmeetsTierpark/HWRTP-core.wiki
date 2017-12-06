@@ -7,7 +7,6 @@ Client -> Server:
 
 | JSON Attribut | Datentyp | Beschreibung |
 | --- | --- | --- |
-
 | user | String | ID des Besuchers. Die ID wird von der Karte eingelesen. Es handelt sich um eine 10 oder 13-stellige EAN codierte Zahl |
 | entry | Boolean | Beschreibt, ob der Besucher den Park durch das Tor betreten (true) oder verlassen (false) will |
 | time | Float | Der aktuelle Zeitpunkt zu dem der Besucher das Tor verwendet hat. [(Unixzeit)](https://de.wikipedia.org/wiki/Unixzeit) | 
